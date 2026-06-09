@@ -1,0 +1,1 @@
+ select avg(Age) as "Avg. age of churned customers" from bank_churn where Exited = 1

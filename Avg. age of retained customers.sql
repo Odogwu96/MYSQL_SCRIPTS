@@ -1,0 +1,1 @@
+ select avg(Age) as "Avg. age of retained customers" from bank_churn where Exited = 0
